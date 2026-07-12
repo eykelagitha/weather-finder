@@ -105,11 +105,14 @@ WeatherFinder-Misi10/
 
 ## 📸 Screenshots
 
-Ambil 4 screenshot untuk dokumentasi:
-1. ![Empty State](screenshot/1_empty.jpeg)
-2. ![Loading state](screenshot/2_loading.jpeg)
-3. ![Success state (weather card)](screenshot/3_success.jpeg)
-4. ![Error state](screenshot/4_error.jpeg)
+| Empty State | Loading State |
+|:-----------:|:-------------:|
+| <img src="./screenshot/1_empty.jpeg" alt="Empty State" width="320"/> | <img src="./screenshot/2_loading.jpeg" alt="Loading State" width="320"/> |
+
+| Success State | Error State |
+|:-------------:|:-----------:|
+| <img src="./screenshot/3_success.jpeg" alt="Success State" width="320"/> | <img src="./screenshot/4_error.jpeg" alt="Error State" width="320"/> |
+
 
 ## 🐛 Troubleshooting
 
@@ -149,7 +152,7 @@ npm install @react-native-async-storage/async-storage
 - ID: 243303621275
 - University: Universitas Prima Indonesia (UNPRI)
 - Program: Information Systems
-- Mata KUliah: Praktikum Pemrograman Mobile (React Native) 
+- Mata Kuliah: Praktikum Pemrograman Mobile (React Native) 
 
 ## 📄 License
 
@@ -158,5 +161,5 @@ MIT
 ---
 
 **Links:**
-- GitHub: [Your Repo Link]
-- Expo Snack: [Your Snack Link]
+**[[GitHub](https://github.com/eykelagitha/weather-finder.git)]**
+**[[Expo Snack](https://snack.expo.dev/@eykel21/weatherfinder)]**
